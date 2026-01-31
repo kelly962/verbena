@@ -94,6 +94,7 @@
             background-clip: text;
             text-decoration: none;
             transition: opacity 0.3s ease;
+            padding-left: 0.15em;
         }
         .logo:hover { opacity: 0.8; }
         .nav-links {
@@ -413,13 +414,8 @@
         
         /* Botanical section dividers */
         .section-botanical {
-            position: absolute;
-            width: 100%;
-            height: 80px;
-            top: 0;
-            left: 0;
-            background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 40'%3E%3Cpath d='M0,20 Q50,10 100,20 T200,20 T300,20 T400,20' fill='none' stroke='%237B6D8E' stroke-width='0.5' opacity='0.2'/%3E%3Ccircle cx='100' cy='20' r='3' fill='%238B2942' opacity='0.15'/%3E%3Ccircle cx='200' cy='20' r='4' fill='%238FA885' opacity='0.15'/%3E%3Ccircle cx='300' cy='20' r='3' fill='%238B2942' opacity='0.15'/%3E%3Cpath d='M150,15 Q155,5 160,15' stroke='%238FA885' fill='none' stroke-width='0.5' opacity='0.3'/%3E%3Cpath d='M250,25 Q255,35 260,25' stroke='%238FA885' fill='none' stroke-width='0.5' opacity='0.3'/%3E%3C/svg%3E") repeat-x center;
-            pointer-events: none;
+            text-align: center;
+            margin-bottom: 1.5rem;
         }
         
         /* Newsletter Section */
@@ -827,6 +823,7 @@
             -webkit-background-clip: text;
             -webkit-text-fill-color: transparent;
             background-clip: text;
+            padding-left: 0.15em;
         }
         .footer-tagline {
             font-family: 'Cormorant Garamond', serif;
@@ -978,7 +975,7 @@
         <ul class="nav-links">
             <li><a href="#services">Services</a></li>
             <li><a href="#about">About</a></li>
-            <li><a href="#blog">Journal</a></li>
+            <li><a href="https://garnethearth.substack.com/" target="_blank">Journal</a></li>
             <li><a href="#contact">Contact</a></li>
             <li><a href="#newsletter" class="nav-cta">Join Waitlist</a></li>
         </ul>
@@ -1033,7 +1030,24 @@
 
     <!-- Newsletter Section -->
     <section class="newsletter-section" id="newsletter">
-        <div class="section-botanical"></div>
+        <div class="section-botanical">
+                <svg width="120" height="40" viewBox="0 0 120 40" fill="none" xmlns="http://www.w3.org/2000/svg" style="opacity: 0.4;">
+                    <!-- Elegant curved vine -->
+                    <path d="M10 20 Q30 10 60 20 Q90 30 110 20" stroke="#8FA885" stroke-width="1" fill="none"/>
+                    <!-- Small leaves along vine -->
+                    <ellipse cx="25" cy="15" rx="6" ry="3" fill="#8FA885" transform="rotate(-20 25 15)"/>
+                    <ellipse cx="45" cy="18" rx="5" ry="2.5" fill="#8FA885" transform="rotate(15 45 18)"/>
+                    <ellipse cx="75" cy="22" rx="5" ry="2.5" fill="#8FA885" transform="rotate(-15 75 22)"/>
+                    <ellipse cx="95" cy="18" rx="6" ry="3" fill="#8FA885" transform="rotate(20 95 18)"/>
+                    <!-- Tiny verbena flower clusters -->
+                    <circle cx="35" cy="14" r="2" fill="#9A8FB0"/>
+                    <circle cx="33" cy="12" r="1.5" fill="#C4BED2"/>
+                    <circle cx="37" cy="12" r="1.5" fill="#C4BED2"/>
+                    <circle cx="85" cy="24" r="2" fill="#9A8FB0"/>
+                    <circle cx="83" cy="26" r="1.5" fill="#C4BED2"/>
+                    <circle cx="87" cy="26" r="1.5" fill="#C4BED2"/>
+                </svg>
+            </div>
         <div class="container text-center">
             <span class="section-label">Be the First to Know</span>
             <h2 class="section-title">Join the Garden</h2>
@@ -1217,6 +1231,9 @@
                     Thoughts on self-care, boundaries, motherhood, and finding your way back to yourself.
                 </p>
             </div>
+            <div style="text-align: center; margin-bottom: 3rem;">
+                <a href="https://garnethearth.substack.com/" target="_blank" class="btn btn-secondary">Visit the Journal</a>
+            </div>
             <div class="blog-grid">
                 <article class="blog-card reveal">
                     <div class="blog-image">
@@ -1232,7 +1249,7 @@
                             In a world that glorifies productivity, learning to simply be 
                             is a revolutionary act of self-love.
                         </p>
-                        <a href="#" class="blog-link">
+                        <a href="https://garnethearth.substack.com/" target="_blank" class="blog-link">
                             Read More
                             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
                                 <path d="M5 12h14M12 5l7 7-7 7"/>
@@ -1254,7 +1271,7 @@
                             Your "no" is a complete sentence. Here's how to reclaim it 
                             without the emotional hangover.
                         </p>
-                        <a href="#" class="blog-link">
+                        <a href="https://garnethearth.substack.com/" target="_blank" class="blog-link">
                             Read More
                             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
                                 <path d="M5 12h14M12 5l7 7-7 7"/>
@@ -1277,7 +1294,7 @@
                             Motherhood changes us, but it doesn't have to mean losing ourselves 
                             in the process.
                         </p>
-                        <a href="#" class="blog-link">
+                        <a href="https://garnethearth.substack.com/" target="_blank" class="blog-link">
                             Read More
                             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
                                 <path d="M5 12h14M12 5l7 7-7 7"/>
@@ -1379,7 +1396,7 @@
                     <ul class="footer-links">
                         <li><a href="#services">Services</a></li>
                         <li><a href="#about">About</a></li>
-                        <li><a href="#blog">Journal</a></li>
+                        <li><a href="https://garnethearth.substack.com/" target="_blank">Journal</a></li>
                         <li><a href="#contact">Contact</a></li>
                     </ul>
                 </div>
